@@ -8,7 +8,6 @@ This repository contains my C programming exercises and small projects developed
   - Basic arithmetic operations
   - Loops and functions (coming soon)
     
-## Projects
 
 Project	| Description	| Concepts
 ---
