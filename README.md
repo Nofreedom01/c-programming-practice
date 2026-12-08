@@ -1,2 +1,16 @@
 # c-programming-practice
-A collection of C programming exercises and small projects developed during my university studies. This repository documents my learning progress, from basic programming concepts to more advanced projects.
+This repository contains my C programming exercises and small projects developed during my university studies.
+
+Topics covered
+  - Variables and data types
+  - User input and output
+  - Conditional statements (if / else)
+  - Basic arithmetic operations
+  - Loops and functions (coming soon)
+    
+Projects
+  Project	Description	Concepts
+  kredit.c	Calculates gross prices based on VAT rates	Variables, scanf, if/else
+
+Goal
+  My goal is to continuously improve my programming skills in C and document my progress throughout my studies.
