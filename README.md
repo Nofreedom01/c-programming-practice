@@ -1,4 +1,4 @@
-### c-programming-practice
+# c-programming-practice
 This repository contains my C programming exercises and small projects developed during my university studies.
 
 ## Topics covered
