@@ -9,6 +9,7 @@ This repository contains my C programming exercises and small projects developed
   - Loops and functions (coming soon)
     
 
+##BASIC - Folder
 Project	| Description	| Concepts
 ---
 - kredit.c | Calculates gross prices based on VAT rates | Variables, scanf, if/else
